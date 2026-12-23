@@ -421,6 +421,7 @@ GameObject:
   - component: {fileID: 475648044}
   - component: {fileID: 475648046}
   - component: {fileID: 475648045}
+  - component: {fileID: 475648047}
   m_Layer: 5
   m_Name: MessageBox
   m_TagString: Untagged
@@ -486,6 +487,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 475648043}
   m_CullTransparentMesh: 1
+--- !u!95 &475648047
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 475648043}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: e111b3097a5c6de4fbdc3bc7323f4168, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1558,6 +1581,206 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 991497877}
   m_CullTransparentMesh: 1
+--- !u!1 &1047530632
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1047530637}
+  - component: {fileID: 1047530636}
+  - component: {fileID: 1047530635}
+  - component: {fileID: 1047530634}
+  - component: {fileID: 1047530633}
+  m_Layer: 0
+  m_Name: Game
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1047530633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047530632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9edcfd2dbd23aa84194294967be60ef1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotAudio
+  spin: {fileID: 8300000, guid: 625624e70b76bf2418cd20fe2887228f, type: 3}
+  reelStop: {fileID: 8300000, guid: a1a9c730101082a40add2f8fc03b3496, type: 3}
+  win: {fileID: 8300000, guid: 4edab5c5740540a4a95b0aa0c25ff078, type: 3}
+  lose: {fileID: 8300000, guid: c85b3207a86ef894eaf715d702444200, type: 3}
+--- !u!82 &1047530634
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047530632}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1047530635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047530632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89d5cc8c61d529444884fe8fd00a8c63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotHud
+  creditsText: {fileID: 991497879}
+  betText: {fileID: 345878971}
+  messageText: {fileID: 1779552760}
+  leverButton: {fileID: 1221169302}
+  betDownButton: {fileID: 1184365002}
+  betUpButton: {fileID: 585957892}
+  yesButton: {fileID: 1441116898}
+  noButton: {fileID: 821686083}
+  closeButton: {fileID: 643920822}
+  popup: {fileID: 143526050}
+  leverUp: {fileID: 2068559851}
+  leverDown: {fileID: 106207215}
+--- !u!114 &1047530636
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047530632}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3465ff437fad9ec49806ddd24ff58721, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
+  reels:
+  - {fileID: 717338660785098457}
+  - {fileID: 1152910361}
+  - {fileID: 1908555718}
+  symbols:
+  - {fileID: 11400000, guid: 8a806a58f051b974d8735840090da8a0, type: 2}
+  - {fileID: 11400000, guid: 171576b9faec76543a9a0d1e086ff322, type: 2}
+  - {fileID: 11400000, guid: 3d05ca7c16808e841a4f90e2cd5235ba, type: 2}
+  - {fileID: 11400000, guid: d9c7f862528bd0e468f6e7f1378831f8, type: 2}
+  hud: {fileID: 1047530635}
+  sfx: {fileID: 1047530633}
+  winAnimator: {fileID: 475648047}
+  bets: 0a0000003200000064000000i
+  startingCredits: 1000
+  firstStopTime: 1.6
+  stopGap: 0.5
+--- !u!4 &1047530637
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1047530632}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 305.02277, y: 188.3128, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1063653138
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,6 +1958,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6258074888409722702, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
   m_PrefabInstance: {fileID: 1152910359}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1152910361 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6615184114892618346, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
+  m_PrefabInstance: {fileID: 1152910359}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21f450eeade99144890a6b2871049377, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1 &1184365000
 GameObject:
   m_ObjectHideFlags: 0
@@ -2699,6 +2933,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6258074888409722702, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
   m_PrefabInstance: {fileID: 1908555716}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1908555718 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6615184114892618346, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
+  m_PrefabInstance: {fileID: 1908555716}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21f450eeade99144890a6b2871049377, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1 &2068559851
 GameObject:
   m_ObjectHideFlags: 0
@@ -2876,6 +3121,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6258074888409722702, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
   m_PrefabInstance: {fileID: 717338660785098455}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &717338660785098457 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6615184114892618346, guid: 33be7efe8efe73645b580ed94e0c6026, type: 3}
+  m_PrefabInstance: {fileID: 717338660785098455}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21f450eeade99144890a6b2871049377, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -2884,3 +3140,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1773524909}
   - {fileID: 866384238}
+  - {fileID: 1047530637}
